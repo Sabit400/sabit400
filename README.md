@@ -68,8 +68,8 @@ I am a **Cybersecurity Specialist and Engineer** with a mission to bridge the ga
 | Credential | Issuer | Domain | Year |
 |---|---|---|---|
 | 🥇 **IBM Cybersecurity Analyst** | IBM | Network Security · Pen Testing · Cryptography | 2025 |
-| 📜 **Google Cybersecurity Certificate** *(In Progress)* | Google / Coursera | SOC · SIEM · IR · Linux · Python · SQL | 2025–2026 |
-| 📜 **CompTIA Security+ Certificate** *(In Progress)* | SOC · SIEM · IR · Linux · Python · SQL . Network | 2025–2026 |
+| 📜 **Google Cybersecurity Certificate** *(In Progress)* | Google | SOC · SIEM · IR · Linux · Python · SQL | 2025–2026 |
+| 📜 **CompTIA Security+ Certificate** *(In Progress)* | CompTIA | SOC · SIEM · IR · Linux · Python · SQL . Network | 2025–2026 |
 | 🔓 **Ethical Hacking Certification** | Basis Institute of Technology | Offensive Security | 2017 - 2018 |
 | 🌐 **Website Development Certification** | SoftTech-IT | Secure Web Development | 2017 |
 | 🏆 **Capstone Design Competition Winner** | Korean Electric Society | Engineering | 2022 |

@@ -35,9 +35,10 @@ method works, not how it would perform in the real world.
 1. **HCS-AI: Human-Centered Artificial Intelligence for sustainable and ethical societies.** *Environment Systems and Decisions*, 2026. Co-author. [DOI](https://doi.org/10.1007/s10669-026-10165-z)
 2. **Data-Driven Test Case Prioritization (DD-TCP): A Machine Learning Framework for Intelligent Software Quality Assurance.** *Computers, Materials & Continua*, 2026. Co-author. [DOI](https://doi.org/10.32604/cmc.2026.077782)
 3. **AI-Driven Predictive Analytics for Intelligent Healthcare Monitoring and Early Disease Detection.** *Journal of Posthumanism*, 2026. Co-author. [DOI](https://doi.org/10.63332/joph.v6i2.4020)
-4. **Emotion Recognition in Children Using Lightweight Deep Learning Model for Mobile Applications.** *IEEE FMLDS*, 2025. Co-author. [DOI](https://doi.org/10.1109/fmlds67896.2025.00045)
-5. **Advanced Cyber Attack Analysis with DNS: A Machine Learning Approach for Threat Detection and Classification.** *IEEE I-SMAC*, 2025. Co-author. [DOI](https://doi.org/10.1109/i-smac65734.2025.11597848)
-6. **Application of Machine Learning for Early Disease Diagnosis in Healthcare.** *Cuestiones de Fisioterapia*, 2022. First author. [DOI](https://doi.org/10.48047/bp9aw408)
+4. **Enhancing Cybersecurity with Adversarial Defense: A Multi-Domain Machine Learning Perspective.** *Well Testing Journal*, 34(S4), 236–260, 2025. Co-author. [Article](https://welltestingjournal.com/index.php/WT/article/view/260)
+5. **Emotion Recognition in Children Using Lightweight Deep Learning Model for Mobile Applications.** *IEEE FMLDS*, 2025. Co-author. [DOI](https://doi.org/10.1109/fmlds67896.2025.00045)
+6. **Advanced Cyber Attack Analysis with DNS: A Machine Learning Approach for Threat Detection and Classification.** *IEEE I-SMAC*, 2025. Co-author. [DOI](https://doi.org/10.1109/i-smac65734.2025.11597848)
+7. **Application of Machine Learning for Early Disease Diagnosis in Healthcare.** *Cuestiones de Fisioterapia*, 2022. First author. [DOI](https://doi.org/10.48047/bp9aw408)
 
 ## Tools
 

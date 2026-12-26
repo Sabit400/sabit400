@@ -8,6 +8,7 @@ where they fall short.
 
 [Website](https://sabitpe97.com) ·
 [LinkedIn](https://www.linkedin.com/in/sabit-md-asad-62b697114) ·
+[Google Scholar](https://scholar.google.com/citations?user=Zvx_TakAAAAJ) ·
 [ResearchGate](https://researchgate.net/profile/Sabit-Md-Asad-2) ·
 [Email](mailto:sabitmdasad97@gmail.com)
 
